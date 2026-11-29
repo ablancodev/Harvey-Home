@@ -1,0 +1,26 @@
+{
+  "name": "harvey-home",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Harvey Home: convierte una tablet vieja en el centro de casa, con dashboard familiar y Harvey, un asistente de voz",
+  "keywords": [
+    "dashboard",
+    "smart-home",
+    "voice-assistant",
+    "whisper",
+    "home-assistant",
+    "tablet"
+  ],
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "whisper": "node --env-file-if-exists=.env scripts/whisper.js",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "node-ical": "^0.27.7"
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#000000">
+  <title>Harvey Home</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // Tema guardado, aplicado antes de pintar (ver Harvey.theme).
+    try {
+      if (localStorage.getItem('harvey-theme') === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', '#eceef3');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+  <main id="dashboard"></main>
+
+  <!-- Núcleo -->
+  <script src="js/core/harvey.js"></script>
+  <script src="js/core/audio.js"></script>
+
+  <!-- Widgets: un fichero por widget -->
+  <script src="js/widgets/clock.js"></script>
+  <script src="js/widgets/weather.js"></script>
+  <script src="js/widgets/sun.js"></script>
+  <script src="js/widgets/voice.js"></script>
+  <script src="js/widgets/homeassistant.js"></script>
+  <script src="js/widgets/calendar-view.js"></script>
+  <script src="js/widgets/calendar.js"></script>
+  <script src="js/widgets/photos.js"></script>
+
+  <!-- Qué widgets se ven y dónde -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
